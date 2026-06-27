@@ -16,4 +16,8 @@ public class BFHLController {
     public ResponseDTO processData(@RequestBody RequestDTO request) {
         return bfhlService.processData(request);
     }
+    @GetMapping("/health")
+    public String health() {
+    return "OK";
+}
 }
